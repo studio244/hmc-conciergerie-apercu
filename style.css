@@ -17,7 +17,8 @@ nav a:not(.btn){text-decoration:none;font-weight:500;font-size:15px;white-space:
 nav a:not(.btn):hover,nav a[aria-current]{border-color:var(--terra);color:var(--terra)}
 .menu{display:none}
 .hero{position:relative;height:min(calc(100svh - 84px),860px);min-height:560px;color:#fff;overflow:hidden;background:var(--encre)}
-.hero>img{position:absolute;inset:0;object-position:50% 60%}
+.hero img,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}.hero video{opacity:0;transition:opacity .8s}.hero video.on{opacity:1}
+.pause{position:absolute;z-index:2;top:20px;right:20px;width:46px;height:46px;padding:0;display:grid;place-items:center;background:rgba(43,20,12,.55);border:1px solid rgba(255,255,255,.7);cursor:pointer}.pause[hidden]{display:none}.pause:hover{background:var(--terra)}.pause:before{content:"";width:12px;height:14px;border:solid #fff;border-width:0 4px}.pause.lire:before{width:0;height:0;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(75deg,rgba(43,20,12,.82),rgba(43,20,12,.38) 52%,rgba(43,20,12,.05) 80%)}
 .hero .w{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-block:clamp(36px,5vw,72px)}
 .hero h1{max-width:13ch}.hero p{max-width:50ch;margin-top:22px;font-size:18px}.hero .vide{color:#fff}.hero .vide:hover{background:#fff;color:var(--encre)}
